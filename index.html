@@ -71,7 +71,7 @@ html.js:not(.opened) body{overflow:hidden}
 /* ---------- header ---------- */
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
 .bar{max-width:1180px;margin:auto;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.mono{font:34px/1 var(--script);color:var(--maroon);text-decoration:none}
+.mono{flex:none;white-space:nowrap;font:34px/1 var(--script);color:var(--maroon);text-decoration:none}
 :root[data-theme=dark] .mono{color:var(--gold2)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mono{color:var(--gold2)}}
 nav{display:flex;gap:4px;overflow-x:auto}
@@ -203,7 +203,7 @@ footer .mono{font-size:46px}
 .pol.wide img{aspect-ratio:12/7}
 .pol figcaption{font:24px/1 var(--script);color:var(--maroon);text-align:center;padding:10px 4px 12px}
 .pols .wide{grid-column:span 2}
-@media (min-width:820px){.pols{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;align-items:start}.pols .wide{grid-column:span 2}.pols .lo{margin-top:60px}}
+@media (min-width:820px){.pols{max-width:700px;margin-inline:auto;gap:28px;align-items:start}.pols .wide{grid-column:span 2}.pols .lo{margin-top:60px}}
 
 .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:10px;max-width:760px;margin:30px auto 0}
 .duo .nm{font:500 clamp(18px,4.6vw,30px) var(--caps);color:var(--maroon);letter-spacing:.06em}
@@ -396,7 +396,6 @@ html:not(.js) .reveal{opacity:1;transform:none}
       <div class="pols">
         <figure class="pol reveal" data-from="left" data-par=".05" style="--r:-3deg"><img src="couple-home.jpg" alt="Dhanya and Prashant at home" loading="lazy"><figcaption>Together</figcaption></figure>
         <figure class="pol reveal lo" data-from="drop" data-par="-.04" style="--r:2.5deg;--d:.15s"><img src="couple-flowers.jpg" alt="Dhanya and Prashant among the flowers" loading="lazy"><figcaption>All smiles</figcaption></figure>
-        <figure class="pol reveal wide" data-from="right" data-par=".06" style="--r:-1.5deg;--d:.3s"><img src="couple-flowers-wide.jpg" alt="Dhanya and Prashant" loading="lazy"><figcaption>Forever begins here</figcaption></figure>
       </div>
     </div>
   </section>
