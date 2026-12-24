@@ -242,6 +242,17 @@ html:not(.js) .reveal{opacity:1;transform:none}
 @keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(2.5deg)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .stamp{-webkit-mask:none;mask:none;outline:8px dotted var(--bg);outline-offset:-4px}
+@media (max-width:520px){
+  .bar{padding:8px 10px;gap:6px}
+  .mono{font-size:26px}
+  nav{gap:0;scrollbar-width:none}
+  nav::-webkit-scrollbar{display:none}
+  nav a{font-size:11px;letter-spacing:.02em;padding:12px 5px}
+  .table .jas-l{left:-34px;opacity:.55}
+}
+/* keep decorations and slide-in cards from widening the page on phones */
+main,footer{overflow-x:clip}
+.petal{max-width:100%}
 </style>
 </head>
 <body>
